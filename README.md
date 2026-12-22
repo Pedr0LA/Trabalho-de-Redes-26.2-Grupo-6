@@ -50,6 +50,28 @@ cd Trabalho-de-Redes-26.2-Grupo-6/trabalho-redes-ig/ig_starter
 
 ## 3. Parte 4: Medindo a decomposição pitagórica
 
+Dois fluxos TCP Reno compartilham um gargalo de 10 Mb/s, com buffer de
+100 pacotes, RTT de 40 ms e início escalonado de 15 s. São três repetições
+de 150 s após o início do segundo fluxo.
+
+Na raiz do repositório, instale as dependências adicionais e execute:
+
+    sudo apt install python3-scipy iproute2 iputils-ping
+    cd trabalho-redes-ig/parte4
+    sudo ./run_p4.sh
+
+Os CSVs das três repetições e os gráficos estão nas pastas
+[dados/p4](trabalho-redes-ig/parte4/dados/p4/) e
+[resultados/p4](trabalho-redes-ig/parte4/resultados/p4/).
+Os metadados e logs do iperf3 acompanham o ZIP entregue no Google Classroom.
+Para reproduzir todos os gráficos e tabelas, copie a pasta dados/ desse ZIP
+para trabalho-redes-ig/parte4/ e execute, dentro da Parte 4:
+
+    ./plot_all.sh
+
+Consulte o [README da Parte 4](trabalho-redes-ig/parte4/README.md) para as
+instruções completas, critérios de análise e como executar novas rodadas.
+
 ## 4. Parte 5: Leis de escala janela x perda
 
 Um único fluxo TCP Reno passa por um gargalo de 50 Mb/s, com buffer de 2000 pacotes e

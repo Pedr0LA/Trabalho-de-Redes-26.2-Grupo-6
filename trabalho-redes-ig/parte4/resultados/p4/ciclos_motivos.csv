@@ -1,0 +1,17 @@
+rep,motivo,quantidade
+1,MD_inicial_nao_sincronizada,23
+1,aceito,15
+1,fora_periodo_comum_ou_amostra_ausente,4
+1,piso_ruido,5
+1,slow_start,1
+2,MD_inicial_nao_sincronizada,31
+2,aceito,13
+2,fora_periodo_comum_ou_amostra_ausente,2
+2,piso_ruido,2
+2,slow_start,1
+2,timeout_possivel,1
+3,MD_inicial_nao_sincronizada,19
+3,aceito,15
+3,fora_periodo_comum_ou_amostra_ausente,2
+3,piso_ruido,6
+3,slow_start,1

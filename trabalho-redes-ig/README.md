@@ -15,6 +15,7 @@ perda e o efeito da sincronização de perdas sobre a justiça entre RTTs.
 |---|---|
 | [`enunciado/`](enunciado/) | enunciado em LaTeX (`main.tex`) e em PDF (`enunciado.pdf`) |
 | [`ig_starter/`](ig_starter/) | código inicial: topologia haltere, monitor de cwnd, métricas, gráficos e verificações numéricas da teoria — ver o [README](ig_starter/README.md) |
+| [`parte4/`](parte4/) | scripts e documentação do Grupo 6 para a Parte 4 — ver o [README](parte4/README.md) |
 
 O enunciado é autocontido: a teoria está na Seção 3 e as derivações no Apêndice C. O
 código da primeira parte (bufferbloat: `bufferbloat.py`, `run.sh`, `monitor.py`, …) é o
@@ -33,6 +34,17 @@ sudo python3 dumbbell.py --n 2 --cc reno --rtt-ms 40 --bw 10 --buffer 100 \
      --stagger 15 --duration 120 --qmon --out dados/teste
 python3 plot_cwnd.py dados/teste -o teste.png
 ```
+
+## Parte 4 — execução e reprodução
+
+Na pasta `trabalho-redes-ig/parte4/`, depois de instalar as dependências do
+[README da Parte 4](parte4/README.md), execute `sudo ./run_p4.sh`.
+Os CSVs das três rodadas e os gráficos estão no repositório. O ZIP entregue
+no Google Classroom contém também os metadados e logs originais do iperf3.
+Copie a pasta `dados/` extraída do ZIP para `parte4/`
+e execute `./plot_all.sh` para regenerar as figuras e tabelas, inclusive
+a análise adicional dos fatores de redução. Os resultados são gerados
+em `parte4/resultados/p4/`.
 
 ## Testes automáticos
 

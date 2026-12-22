@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+/dados/**
+!/dados/LICENSE.md
+!/dados/p4/
+!/dados/p4/reno-n2-B100/
+!/dados/p4/reno-n2-B100/rep[123]/
+!/dados/p4/reno-n2-B100/rep[123]/*.csv
+/resultados/**
+!/resultados/p4/
+!/resultados/p4/*.csv
+!/resultados/p4/*.png

@@ -1,0 +1,7 @@
+grupo,momento,eventos,manteve,variou
+Demais casos,U_imediato,5,1,4
+Demais casos,U_pos_recuperacao,5,0,5
+Iguais,U_imediato,7,0,7
+Iguais,U_pos_recuperacao,7,7,0
+Só com arredondamento,U_imediato,48,0,48
+Só com arredondamento,U_pos_recuperacao,48,13,35
