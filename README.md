@@ -48,6 +48,51 @@ cd Trabalho-de-Redes-26.2-Grupo-6/trabalho-redes-ig/ig_starter
 
 ## 2. Parte 2: Bufferbloat e o dente de serra do Reno
 
+Um único fluxo TCP Reno com um gargalo de 1.5 Mb/s, rodando em dois cenários
+com buffers differentes, um com 100 pacotes e o outro com 20, a princípio.
+
+Os dados obtidos nessa parte estão no diretório `trabalho-redes-ig/ig_starter/dados/p2`, 
+no arquivo ZIP com todos os arquivos.
+
+Para rodar o primeiro caso basta, no diretório raíz, executar os comandos:
+
+```bash
+cd trabalho-redes-ig/ig_starter
+sudo python3 dumbbell.py --n 1 --cc reno --rtt-ms 20 --bw 1.5 --buffer 100 --duration 200 --qmon --ping --out dados/p2/q100 
+```
+
+Em seguida, para obter a imagem, em png, do gráfico junto da média e 
+desvio padrão do RTT, utiliza-se o comando:
+
+```bash
+python3 plot_cwnd.py dados/p2/q100 -o p2-q100.png
+```
+
+Para obter os mesmos resultados porém com o buffer de tamanho 20, os comandos são:
+
+```bash
+cd trabalho-redes-ig/ig_starter
+sudo python3 dumbbell.py --n 1 --cc reno --rtt-ms 20 --bw 1.5 --buffer 20 --duration 200 --qmon --ping --out dados/p2/q20
+python3 plot_cwnd.py dados/p2/q20 -o p2-q20.png 
+```
+
+Também foram feitos duas rodadas adicionais com buffers de tamanho 5 e 3, utilizando os 
+mesmos comandos mas trocando a flag `--buffer` para o valor correspondente (5 ou 3) e 
+trocando a flag `--out` para o diretório correto (`dados/p2/q3`, por exemplo). 
+Também é necessário trocar os parâmetros do `plot_cwnd.py` para `dados/p2/q3 -o p2-q3.png` (ou `q5` para o outro caso).
+
+Por fim, o script `analise.py` retorna 4 métricas: *Pico, Vale, Ocupacao* e *Fila media*. 
+Ele funciona coletando os dados de um experimento específico, determinado pela variável `RODADA` presente no código. 
+Ela deve ser alterada manualmente no código para analisar diferentes experimentos. 
+
+Por exemplo, se quisermos a análise do experimento com buffer de 100 pacotes 
+a única alteração que deve ser feita no código é alterar o valor da variável:
+
+```bash
+RODADA = "q100"
+```
+
+
 ## 3. Parte 4: Medindo a decomposição pitagórica
 
 Dois fluxos TCP Reno compartilham um gargalo de 10 Mb/s, com buffer de
