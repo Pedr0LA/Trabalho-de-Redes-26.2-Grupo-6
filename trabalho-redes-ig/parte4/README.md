@@ -129,26 +129,6 @@ de propagação discrepante. São indicadores diagnósticos, não provas isolada
 saturação. O script não descarta uma repetição por esses alertas. Registre a decisão
 sobre validade de cada rodada ao analisar os dados.
 
-O `metadata.json` guarda `commit` quando o pacote está em um repositório,
-o commit de base do clone do grupo e hashes SHA-256 dos arquivos que de fato
-foram executados. Nas três rodadas entregues, a VM não continha o Git do grupo,
-de modo que o campo `commit` é `desconhecida`. O commit de base é
-`4f33c4d82bd55b2210f1c0884776990f8500b1aa`.
-As versões originais dos dois scripts de análise e plotagem alterados após
-a coleta estão em [proveniencia/](proveniencia/README.md).
-Os hashes dos oito scripts originais foram conferidos com os metadados
-das três rodadas.
-
-**Correção da versão 2:** a primeira versão do monitor interpretava três campos
-do `TCP_INFO` com índices incorretos. A janela aparecia como o MSS anunciado
-(por exemplo, 1448), o `ssthresh` como a janela e o RTT como sua variação.
-Agora os campos são lidos pelo nome, conforme o layout da estrutura do Linux,
-e o monitor compara amostras estáveis com `ss -tin` no próprio namespace até
-confirmar cwnd, MSS, RTT e, se definido, ssthresh. A sanidade também registra
-os mínimos, máximos e número de valores distintos das janelas. A coleta da
-versão antiga precisa ser refeita; rodadas sem `versao_coletor: 2` no metadata
-serão rejeitadas e preservadas como tentativas anteriores pelo script de execução.
-
 ### Detecção de eventos (4.1 e 4.3)
 
 - Uma diminuição de `ssthresh` ou queda de cwnd superior a 20% serve de sinal
