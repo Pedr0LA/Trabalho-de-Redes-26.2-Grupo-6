@@ -1,9 +1,6 @@
-# Parte 4 — reexecução do experimento
+# Parte 
 
-Resolução independente da Parte 4 para Ubuntu 24.04, baseada no `ig_starter` do professor.
-Use esta pasta dentro do repositório ou copie-a inteira para a VM. A topologia e os parâmetros são os do enunciado:
-dois fluxos TCP Reno, gargalo de 10 Mb/s, fila drop-tail de 100 pacotes, RTT de
-propagação de 40 ms e segundo fluxo iniciado 15 s após o primeiro.
+Resolução Parte 4 para Ubuntu 24.04
 
 ## Instalação na VM (uma vez)
 
