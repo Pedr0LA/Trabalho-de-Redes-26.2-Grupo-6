@@ -201,9 +201,3 @@ quando há pelo menos três repetições representadas.
 As comparações são complementares, realizadas após a análise inicial.
 Os resultados sem esses filtros estão em `ciclos_ic95.csv` e os resultados
 adicionais em `fatores_ic95.csv`.
-
-## Licenças
-
-O código utiliza a [licença MIT](LICENSE). Os dados das três rodadas e os
-resultados derivados utilizam a licença CC BY 4.0, indicada no arquivo
-`dados/LICENSE.md` do ZIP entregue no Classroom.
